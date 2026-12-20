@@ -78,13 +78,7 @@
 
 ---
 
-## 🐍 Contribution Activity
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/Parth00222/Parth00222/output/github-contribution-grid-snake-dark.svg" />
-</p>
-
----
 
 ## 🎯 Currently Focusing On
 
